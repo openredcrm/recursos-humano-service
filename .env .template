@@ -1,0 +1,13 @@
+# DB
+DB_HOST=localhost
+DB_PORT=3306
+DB_USERNAME=root
+DB_PASSWORD=password
+DB_DATABASE=ades
+
+# JWT
+JWT_SECRET=supersecretkey
+JWT_EXPIRES_IN=3600s
+
+# Server port
+PORT=3001
